@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "holofote.mixin",
+  "plugin": "holofote.mixin.HolofoteMixinPlugin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "KeyframeTypeAdapterMixin",
+    "FlashbackGsonMixin",
+    "EditorStateMixin",
+    "LevelRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

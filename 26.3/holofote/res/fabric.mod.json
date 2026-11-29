@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "holofote",
+  "version": "0.7.0",
+  "name": "Holofote",
+  "description": "Bloco holofote invisivel com luz volumetrica (estilos Cinema e PSX). Botao direito configura. Tambem da pra animar no Flashback (Add Element > Holofote). F8 = holofote de teste.",
+  "authors": ["Pipe"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["holofote.HolofoteMod"],
+    "client": ["holofote.HolofoteClient"]
+  },
+  "mixins": [{ "config": "holofote.mixins.json", "environment": "client" }],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "fabric-api": "*",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  },
+  "suggests": {
+    "flashback": ">=0.43.6",
+    "iris": "*"
+  }
+}
